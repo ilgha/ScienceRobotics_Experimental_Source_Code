@@ -1,0 +1,211 @@
+<?xml version="1.0" ?>
+<argos-configuration>
+	<framework>
+		<experiment length="180" ticks_per_second="10" random_seed="19000" real_time="true" vss_host="192.168.1.143" vss_port="4050"/>
+	</framework>
+	<loop_functions library="/home/trackingsystem/Ilyes/Epuck-POCA-Argos/AutoMoDe-loopfunctions/build/loop-functions/poca/libAggregationTwoSpotsXOR.so" label="aggregation_xor">
+		<params dist_radius="1.2" number_robots="20"/>
+	</loop_functions>
+	<controllers>
+		<poca_controller id="poca_cyclamen" library="/home/trackingsystem/Ilyes/ScienceRobotics2025/argos-poca/build/src/libpoca_controller.so">
+			<sensors>
+				<epuck_proximity implementation="default" show_rays="false" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/proximity_sensor.xml"/>
+				<epuck_range_and_bearing implementation="medium" medium="rab" data_size="4" noise_std_deviation="1.5" loss_probability="0.75" calibrated="true" low_level_config="/home/root/igharbi/calibrations/range_and_bearing_sensor.xml"/>
+				<epuck_light implementation="default" show_rays="false" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/light_sensor.xml"/>
+				<epuck_ground implementation="rot_z_only" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/ground_sensor.xml"/>
+			</sensors>
+			<actuators>
+				<epuck_wheels implementation="default" noise_std_dev="0.05"/>
+				<epuck_range_and_bearing implementation="medium" medium="rab" data_size="4" range="0.6"/>
+			</actuators>
+			<params net_path="cyclamen/XORCyclamen6.txt"/>
+		</poca_controller>
+		<poca_controller id="poca_tulip" library="/home/trackingsystem/Ilyes/ScienceRobotics2025/argos-poca/build/src/libpoca_controller.so">
+			<sensors>
+				<epuck_proximity implementation="default" show_rays="false" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/proximity_sensor.xml"/>
+				<epuck_range_and_bearing implementation="medium" medium="rab" data_size="4" noise_std_deviation="1.5" loss_probability="0.75" calibrated="true" low_level_config="/home/root/igharbi/calibrations/range_and_bearing_sensor.xml"/>
+				<epuck_light implementation="default" show_rays="false" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/light_sensor.xml"/>
+				<epuck_ground implementation="rot_z_only" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/ground_sensor.xml"/>
+			</sensors>
+			<actuators>
+				<epuck_wheels implementation="default" noise_std_dev="0.05"/>
+				<epuck_range_and_bearing implementation="medium" medium="rab" data_size="4" range="0.6"/>
+			</actuators>
+			<params net_path="tulip/XORTulip1.txt"/>
+		</poca_controller>
+		<poca_controller id="poca_lily" library="/home/trackingsystem/Ilyes/ScienceRobotics2025/argos-poca/build/src/libpoca_controller.so">
+			<sensors>
+				<epuck_proximity implementation="default" show_rays="false" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/proximity_sensor.xml"/>
+				<epuck_range_and_bearing implementation="medium" medium="rab" data_size="4" noise_std_deviation="1.5" loss_probability="0.75" calibrated="true" low_level_config="/home/root/igharbi/calibrations/range_and_bearing_sensor.xml"/>
+				<epuck_light implementation="default" show_rays="false" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/light_sensor.xml"/>
+				<epuck_ground implementation="rot_z_only" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/ground_sensor.xml"/>
+			</sensors>
+			<actuators>
+				<epuck_wheels implementation="default" noise_std_dev="0.05"/>
+				<epuck_range_and_bearing implementation="medium" medium="rab" data_size="4" range="0.6"/>
+			</actuators>
+			<params net_path="lily/XORLily6.txt"/>
+		</poca_controller>
+		<poca_controller id="poca_daisy" library="/home/trackingsystem/Ilyes/ScienceRobotics2025/argos-poca/build/src/libpoca_controller.so">
+			<sensors>
+				<epuck_proximity implementation="default" show_rays="false" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/proximity_sensor.xml"/>
+				<epuck_range_and_bearing implementation="medium" medium="rab" data_size="4" noise_std_deviation="1.5" loss_probability="0.75" calibrated="true" low_level_config="/home/root/igharbi/calibrations/range_and_bearing_sensor.xml"/>
+				<epuck_light implementation="default" show_rays="false" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/light_sensor.xml"/>
+				<epuck_ground implementation="rot_z_only" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/ground_sensor.xml"/>
+			</sensors>
+			<actuators>
+				<epuck_wheels implementation="default" noise_std_dev="0.05"/>
+				<epuck_range_and_bearing implementation="medium" medium="rab" data_size="4" range="0.6"/>
+			</actuators>
+			<params net_path="daisy/XORDaisy4.txt"/>
+		</poca_controller>
+		<poca_controller id="poca_dandel" library="/home/trackingsystem/Ilyes/ScienceRobotics2025/argos-poca/build/src/libpoca_controller.so">
+			<sensors>
+				<epuck_proximity implementation="default" show_rays="false" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/proximity_sensor.xml"/>
+				<epuck_range_and_bearing implementation="medium" medium="rab" data_size="4" noise_std_deviation="1.5" loss_probability="0.75" calibrated="true" low_level_config="/home/root/igharbi/calibrations/range_and_bearing_sensor.xml"/>
+				<epuck_light implementation="default" show_rays="false" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/light_sensor.xml"/>
+				<epuck_ground implementation="rot_z_only" noise_level="0.05" calibrated="true" low_level_config="/home/root/igharbi/calibrations/ground_sensor.xml"/>
+			</sensors>
+			<actuators>
+				<epuck_wheels implementation="default" noise_std_dev="0.05"/>
+				<epuck_range_and_bearing implementation="medium" medium="rab" data_size="4" range="0.6"/>
+			</actuators>
+			<params net_path="dandel/XORDandel3.txt"/>
+		</poca_controller>
+	</controllers>
+	<arena size="10, 10, 2" center="0,0,0">
+		<floor id="floor" source="loop_functions" pixels_per_meter="300"/>
+		<light id="light" position="0,-1.35,0.45" orientation="0,0,0" color="black" intensity="0.0" medium="leds"/>
+		<box id="wall_1" size="0.01,.66,0.08" movable="false">
+			<body position="-1.231,0,0" orientation="0,0,0"/>
+		</box>
+		<box id="wall_2" size="0.01,.66,0.08" movable="false">
+			<body position="1.231,0,0" orientation="0,0,0"/>
+		</box>
+		<box id="wall_3" size="0.01,.66,0.08" movable="false">
+			<body position="0,1.231,0" orientation="90,0,0"/>
+		</box>
+		<box id="wall_4" size="0.01,.66,0.08" movable="false">
+			<body position="0,-1.231,0" orientation="90,0,0"/>
+		</box>
+		<box id="wall_5" size="0.01,.66,0.08" movable="false">
+			<body position="-.615,-1.066,0" orientation="60,0,0"/>
+		</box>
+		<box id="wall_6" size="0.01,.66,0.08" movable="false">
+			<body position="-1.066,-.615,0" orientation="30,0,0"/>
+		</box>
+		<box id="wall_7" size="0.01,.66,0.08" movable="false">
+			<body position=".615,1.066,0" orientation="60,0,0"/>
+		</box>
+		<box id="wall_8" size="0.01,.66,0.08" movable="false">
+			<body position="1.066,.615,0" orientation="30,0,0"/>
+		</box>
+		<box id="wall_9" size="0.01,.66,0.08" movable="false">
+			<body position="-.615,1.066,0" orientation="-60,0,0"/>
+		</box>
+		<box id="wall_10" size="0.01,.66,0.08" movable="false">
+			<body position="-1.066,.615,0" orientation="-30,0,0"/>
+		</box>
+		<box id="wall_11" size="0.01,.66,0.08" movable="false">
+			<body position=".615,-1.066,0" orientation="-60,0,0"/>
+		</box>
+		<box id="wall_12" size="0.01,.66,0.08" movable="false">
+			<body position="1.066,-.615,0" orientation="-30,0,0"/>
+		</box>
+		<e-puck id="epuck_36_28">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_33_33">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_22_34">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_41_40">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_37_48">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_26_51">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_13_52">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_40_57">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_31_72">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_30_76">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_17_77">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_45_80">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_23_82">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_25_83">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_38_84">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_43_85">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_3_86">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_24_87">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_16_88">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+		<e-puck id="epuck_10_89">
+			<body orientation="0,0,0" position="0,0,0"/>
+			<controller config="poca_cyclamen"/>
+		</e-puck>
+	</arena>
+	<physics_engines>
+		<iridia_tracking_system id="its" translate_x="0" translate_y="0" rotate_phi="1.5708" topic="odometry/filtered"/>
+	</physics_engines>
+	<media>
+		<led id="leds" grid_size="1,1,1"/>
+		<range_and_bearing id="ircom"/>
+		<range_and_bearing id="rab"/>
+	</media>
+	<visualization>
+		<qt-opengl>
+			<camera>
+				<placement idx="0" position="0,0,4.5" look_at="0,0,0" lens_focal_length="30"/>
+			</camera>
+		</qt-opengl>
+	</visualization>
+</argos-configuration>

@@ -1,0 +1,101 @@
+{
+  "id"  : [28,33,34,40,48,51,52,57,72,76,77,80,82,83,84,85,86,87,88,89],
+  "tags": [36,33,22,41,37,26,13,40,31,30,17,45,23,25,38,43, 3,24,16,10],
+  "base_ip" : "192.168.1",
+  "username" : "root",
+
+  "ssh_key": {
+    "target_folder" : "/home/root/.ssh/",
+    "source_files" : [
+      "/home/trackingsystem/Ilyes/tycho-scripts/authorized_keys"
+    ]
+  },
+
+  "controller": {
+      "target_folder" : "/home/root/igharbi/ScienceRobotics2025/controller/",
+      "source_files" : [
+        "/home/trackingsystem/Ilyes/ScienceRobotics2025/argos-poca/epuck_build/src/poca"
+      ]
+  },
+
+  "cycl_net_param": {
+    "target_folder" : "/home/root/igharbi/ScienceRobotics2025/cyclamen/",
+    "source_files" : [
+      "/home/trackingsystem/Ilyes/ScienceRobotics2025/XOR/controllers/cyclamen/*.txt"
+    ]
+  },
+
+  "tulip_net_param": {
+    "target_folder" : "/home/root/igharbi/ScienceRobotics2025/tulip/",
+    "source_files" : [
+      "/home/trackingsystem/Ilyes/ScienceRobotics2025/XOR/controllers/tulip/*.txt"
+    ]
+  },
+
+  "lily_net_param": {
+    "target_folder" : "/home/root/igharbi/ScienceRobotics2025/lily/",
+    "source_files" : [
+      "/home/trackingsystem/Ilyes/ScienceRobotics2025/XOR/controllers/lily/*.txt"
+    ]
+  },
+  
+  "daisy_net_param": {
+      "target_folder" : "/home/root/igharbi/ScienceRobotics2025/daisy/",
+      "source_files" : [
+        "/home/trackingsystem/Ilyes/ScienceRobotics2025/XOR/controllers/daisy/*.txt"
+      ]
+  },
+
+  "dandel_net_param": {
+    "target_folder" : "/home/root/igharbi/ScienceRobotics2025/dandel/",
+    "source_files" : [
+      "/home/trackingsystem/Ilyes/ScienceRobotics2025/XOR/controllers/dandel/*.txt"
+    ]
+  },
+  
+  "pathplanning": {
+      "target_folder" : "/home/root/igharbi/ScienceRobotics2025/pathplanning/",
+      "source_files" : [
+        "/home/trackingsystem/Ilyes/tycho_engine/build_epuck/testing/controllers/path_planning_controller",
+        "/home/trackingsystem/Ilyes/tycho_engine/build_epuck/plugins/robots/libargos3plugin_epuck_genericvirtualsensorsandactuators.so",
+        "/home/trackingsystem/Ilyes/ScienceRobotics2025/path_planning_dodecagonal_arena.argos",
+        "/home/trackingsystem/Ilyes/ScienceRobotics2025/start_path_planning.sh"
+      ]
+  },
+  
+  "calibrations": {
+      "target_folder" : "/home/root/igharbi/calibrations/",
+      "source_files" : [
+        "/home/trackingsystem/Ilyes/argos3-epuck/build_epuck/testing/calibration",
+        "/home/trackingsystem/Ilyes/tycho-scripts/calibration/calibration_epuck.xml",
+        "/home/trackingsystem/Ilyes/tycho-scripts/calibration/startground.sh",
+        "/home/trackingsystem/Ilyes/tycho-scripts/calibration/startlight.sh",
+        "/home/trackingsystem/Ilyes/tycho-scripts/calibration/startproximity.sh",
+        "/home/trackingsystem/Ilyes/tycho-scripts/calibration/startrange_and_bearing.sh",
+        "/home/trackingsystem/Ilyes/argos3-epuck/build_epuck/testing/watcher",
+        "/home/trackingsystem/Ilyes/tycho-scripts/calibration/watcher.xml"
+      ]
+  },
+
+  "camera_calibrations": {
+    "target_folder" : "/home/root/igharbi/calibrations/",
+    "source_files" : [
+      "/home/trackingsystem/Ilyes/argos3-epuck/build_epuck/plugins/robots/e-puck/epuck_camera_configurator_server",
+      "/home/trackingsystem/Ilyes/tycho-scripts/calibration/omnidirectional_camera_sensor.xml"
+    ]
+  },
+  
+  "missions": {
+      "target_folder" : "/home/root/igharbi/ScienceRobotics2025/missions/",
+      "source_files" : [
+        "/home/trackingsystem/Ilyes/ScienceRobotics2025/XOR/Robotfiles/*.xml"
+      ]
+  },
+  
+  "experiments": {
+      "target_folder" : "/home/root/igharbi/ScienceRobotics2025/",
+      "source_files" : [
+        "/home/trackingsystem/Ilyes/ScienceRobotics2025/XOR/Robotfiles/*.sh"
+      ]
+  }
+}

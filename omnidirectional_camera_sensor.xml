@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<camera-configuration>
+    <img_grabber center_x="193" center_y="143" width="352" height="288" radius="105" gain="0" exposure="0" />
+    <red enabled="false" hue_min="167" hue_max="175" sat_min="120" sat_max="195" value_min="230" value_max="255" area_min="10" area_max="33555" />
+    <blue enabled="false" hue_min="107" hue_max="120" sat_min="125" sat_max="210" value_min="200" value_max="255" area_min="10" area_max="10000" />
+    <green enabled="false" hue_min="60" hue_max="70" sat_min="100" sat_max="200" value_min="200" value_max="255" area_min="15" area_max="10000" />
+    <magenta enabled="true" hue_min="130" hue_max="157" sat_min="123" sat_max="225" value_min="200" value_max="255" area_min="10" area_max="10000" />
+    <yellow enabled="false" hue_min="4" hue_max="23" sat_min="95" sat_max="210" value_min="155" value_max="255" area_min="10" area_max="10000" />
+    <cyan enabled="true" hue_min="88" hue_max="98" sat_min="110" sat_max="230" value_min="137" value_max="255" area_min="10" area_max="10000" />
+    <brown enabled="false" hue_min="10" hue_max="120" sat_min="10" sat_max="10" value_min="30" value_max="100" area_min="10" area_max="10000" />
+    <orange enabled="false" hue_min="10" hue_max="120" sat_min="10" sat_max="10" value_min="30" value_max="100" area_min="10" area_max="10000" />
+    <purple enabled="false" hue_min="10" hue_max="120" sat_min="10" sat_max="10" value_min="30" value_max="100" area_min="10" area_max="10000" />
+    <pixel_to_cm_conversion alpha="0.487435" beta="1.04002" cm_one="10" pixel_one="77" cm_two="30" pixel_two="105" />
+</camera-configuration>
