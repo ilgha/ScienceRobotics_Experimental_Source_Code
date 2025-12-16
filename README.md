@@ -112,3 +112,6 @@ How to run experiments
 - Launch argos3 on tycho
 - Launch startE.sh on all e-pucks (they will connect to argos3 on tycho)
 - Press play on tycho and run the experiment
+
+# Copyright
+© 2025 Université libre de Bruxelles - All Rights Reserved.
