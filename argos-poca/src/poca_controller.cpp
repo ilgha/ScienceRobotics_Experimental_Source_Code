@@ -63,11 +63,11 @@ void CEPuckPoca::Init(argos::TConfigurationNode& t_node) {
    m_pcBehavRepulsion     = new AutoMoDeBehaviourRepulsion();
 
    m_vecBehaviors.push_back(m_pcBehavStop);         // index 0
-   m_vecBehaviors.push_back(m_pcBehavStop);  // index 1
+   m_vecBehaviors.push_back(m_pcBehavExploration);  // index 1
    m_vecBehaviors.push_back(m_pcBehavAttraction);   // index 2
-   m_vecBehaviors.push_back(m_pcBehavStop);    // index 3
-   m_vecBehaviors.push_back(m_pcBehavStop);   // index 4
-   m_vecBehaviors.push_back(m_pcBehavStop);// index 5
+   m_vecBehaviors.push_back(m_pcBehavRepulsion);    // index 3
+   m_vecBehaviors.push_back(m_pcBehavPhototaxis);   // index 4
+   m_vecBehaviors.push_back(m_pcBehavAntiPhototaxis);// index 5
 
    // Example param passing
    m_pcBehavExploration->AddParameter("rwm", 5);
